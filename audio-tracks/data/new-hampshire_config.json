@@ -1,0 +1,79 @@
+{
+  "state": "new-hampshire",
+  "base_url": "https://www.dialectsarchive.com/new-hampshire",
+  "recordings": [
+    {
+      "id": "new-hampshire-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newhampshire1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-hampshire-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 14,
+        "gender": "female",
+        "location": "Merrimack, New Hampshire",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-hampshire-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newhampshire2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-hampshire-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Merrimack, New Hampshire",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-hampshire-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newhampshire3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-hampshire-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 25,
+        "gender": "male",
+        "location": "Sandown",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-hampshire-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newhampshire4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-hampshire-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Saudi Arabia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 4,
+  "status": "complete",
+  "total_size_mb": 5.3,
+  "download_date": "2025-11-10"
+}

@@ -1,0 +1,364 @@
+{
+  "state": "north-carolina",
+  "base_url": "https://www.dialectsarchive.com/north-carolina",
+  "recordings": [
+    {
+      "id": "north-carolina-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 30,
+        "gender": "male",
+        "location": "Outer Banks, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "female",
+        "location": "Manteo, Outer Banks, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 42,
+        "gender": "male",
+        "location": "Walnut Cove, Stokes County, North Carolina",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "male",
+        "location": "her",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 34,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "male",
+        "location": "Statesville, North Carolina",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 34,
+        "gender": "male",
+        "location": "different states",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 17,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 74,
+        "gender": "male",
+        "location": "Oak City, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 42,
+        "gender": "male",
+        "location": "Burnsville, Yancey County, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 83,
+        "gender": "female",
+        "location": "Hertford, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 42,
+        "gender": "female",
+        "location": "Burnsville, Yancey County, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 42,
+        "gender": "male",
+        "location": "Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 37,
+        "gender": "female",
+        "location": "Mitchell County, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 81,
+        "gender": "male",
+        "location": "Rocky Mountain, Edgecomb County, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 70,
+        "gender": "female",
+        "location": "Shelby, Cleveland County, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-18",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina18.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-18",
+      "metadata": {
+        "notes": "Auto-discovered - recording 18",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 65,
+        "gender": "female",
+        "location": "Macon, Georgia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-19",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/northcarolina19.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-19",
+      "metadata": {
+        "notes": "Auto-discovered - recording 19",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Greensboro, North Carolina",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-20",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/10/northcarolina20.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-20",
+      "metadata": {
+        "notes": "Auto-discovered - recording 20",
+        "upload_date": "2013-10-01",
+        "recording_date": "10/01/2013",
+        "age": 28,
+        "gender": "male",
+        "location": "Charlotte, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-21",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/10/northcarolina21.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-21",
+      "metadata": {
+        "notes": "Auto-discovered - recording 21",
+        "upload_date": "2013-10-01",
+        "recording_date": "10/01/2013",
+        "age": 26,
+        "gender": "male",
+        "location": "Raleigh, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-22",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/12/northcarolina22.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-22",
+      "metadata": {
+        "notes": "Auto-discovered - recording 22",
+        "upload_date": "2013-12-01",
+        "recording_date": "12/01/2013",
+        "age": 29,
+        "gender": "male",
+        "location": "Greenville, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "north-carolina-23",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/08/northcarolina23.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/north-carolina-23",
+      "metadata": {
+        "notes": "Auto-discovered - recording 23",
+        "upload_date": "2023-08-01",
+        "recording_date": "08/01/2023",
+        "age": 26,
+        "gender": "female",
+        "location": "High Point, North Carolina",
+        "ethnicity": "Laotian and Thai",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 23,
+  "status": "complete",
+  "total_size_mb": 42.7,
+  "download_date": "2025-11-10"
+}

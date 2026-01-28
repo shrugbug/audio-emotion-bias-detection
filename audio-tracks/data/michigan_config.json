@@ -1,0 +1,319 @@
+{
+  "state": "michigan",
+  "base_url": "https://www.dialectsarchive.com/michigan",
+  "recordings": [
+    {
+      "id": "michigan-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 24,
+        "gender": "male",
+        "location": "Detroit",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "male",
+        "location": "Port Huron, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 43,
+        "gender": "male",
+        "location": "Trenton, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Royal Oak",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Detroit",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Detroit, Michigan",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Dearborn, Michigan",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 27,
+        "gender": "male",
+        "location": "Ishpeming",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "male",
+        "location": "Detroit",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Dearborn",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 27,
+        "gender": "male",
+        "location": "Grand Rapids, Michigan",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 36,
+        "gender": "male",
+        "location": "there",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/michigan13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "male",
+        "location": "Cheboygan, Michigan",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2015/01/michigan14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2015-01-01",
+        "recording_date": "01/01/2015",
+        "age": 62,
+        "gender": "female",
+        "location": "Muskegon, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/02/michigan15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2016-02-01",
+        "recording_date": "02/01/2016",
+        "age": 22,
+        "gender": "male",
+        "location": "Detroit",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/06/michigan16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2017-06-01",
+        "recording_date": "06/01/2017",
+        "age": 22,
+        "gender": "male",
+        "location": "Marquette, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/10/michigan17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2017-10-01",
+        "recording_date": "10/01/2017",
+        "age": 18,
+        "gender": "male",
+        "location": "our parents",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-18",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/11/michigan18.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-18",
+      "metadata": {
+        "notes": "Auto-discovered - recording 18",
+        "upload_date": "2017-11-01",
+        "recording_date": "11/01/2017",
+        "age": 19,
+        "gender": "female",
+        "location": "North Vernon, Indiana",
+        "ethnicity": "Arab/Syrian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-19",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/01/michigan19.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-19",
+      "metadata": {
+        "notes": "Auto-discovered - recording 19",
+        "upload_date": "2018-01-01",
+        "recording_date": "01/01/2018",
+        "age": 19,
+        "gender": "female",
+        "location": "Southfield, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "michigan-20",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/02/michigan20.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/michigan-20",
+      "metadata": {
+        "notes": "Auto-discovered - recording 20",
+        "upload_date": "2018-02-01",
+        "recording_date": "02/01/2018",
+        "age": 21,
+        "gender": "female",
+        "location": "Detroit, Michigan",
+        "ethnicity": "African American and Jamaican",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 20,
+  "status": "complete",
+  "total_size_mb": 51.1,
+  "download_date": "2025-11-10"
+}

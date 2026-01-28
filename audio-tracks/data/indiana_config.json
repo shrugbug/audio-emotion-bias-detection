@@ -1,0 +1,64 @@
+{
+  "state": "indiana",
+  "base_url": "https://www.dialectsarchive.com/indiana",
+  "recordings": [
+    {
+      "id": "indiana-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/indiana1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/indiana-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 80,
+        "gender": "female",
+        "location": "North Manchester, Indiana",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "indiana-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/indiana2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/indiana-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "male",
+        "location": "Hammond, Indiana",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "indiana-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2015/04/indiana3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/indiana-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2015-04-01",
+        "recording_date": "04/01/2015",
+        "age": 23,
+        "gender": "male",
+        "location": "Evansville, Indiana",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 3,
+  "status": "complete",
+  "total_size_mb": 4.3,
+  "download_date": "2025-11-10"
+}

@@ -1,0 +1,143 @@
+{
+  "state": "arizona",
+  "base_url": "https://www.dialectsarchive.com/arizona",
+  "status": "complete",
+  "total_recordings": 7,
+  "total_size_mb": 16.0,
+  "download_date": "2025-11-10",
+  "recordings": [
+    {
+      "id": "arizona-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/arizona1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-1",
+      "file_size_mb": 2.6,
+      "metadata": {
+        "age": 25,
+        "birth_year": 1985,
+        "birth_date": "25/12/1985",
+        "gender": "male",
+        "location": "Wittmann, Arizona",
+        "ethnicity": "Latino/Chicano",
+        "occupation": "student",
+        "education": "university student",
+        "recorded_by": "Micha Espinosa",
+        "recording_date": "15/07/2010",
+        "notes": "Bilingual (English/Spanish). Family from Michoac\u00e1n, Mexico. Studies Justice Studies at Arizona State University. Border region cadence with Spanish influence.",
+        "upload_date": "2010-15-07"
+      }
+    },
+    {
+      "id": "arizona-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/arizona2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-2",
+      "file_size_mb": 2.2,
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 62,
+        "gender": "female",
+        "location": "Nogales, Arizona",
+        "ethnicity": "Latina/Chicana",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "arizona-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/arizona3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-3",
+      "file_size_mb": 2.3,
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "female",
+        "location": "Globe, Arizona",
+        "ethnicity": "Hispanic/Chicana",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "arizona-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/11/arizona4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-4",
+      "file_size_mb": 2.2,
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2012-11-01",
+        "recording_date": "11/01/2012",
+        "age": 21,
+        "gender": "female",
+        "location": "Ogden, Utah",
+        "ethnicity": "Navajo",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "arizona-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/12/arizona5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-5",
+      "file_size_mb": 2.4,
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2012-12-01",
+        "recording_date": "12/01/2012",
+        "age": 26,
+        "gender": "female",
+        "location": "Blythe, California",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "arizona-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/07/arizona6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-6",
+      "file_size_mb": 1.4,
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2019-07-01",
+        "recording_date": "07/01/2019",
+        "age": 22,
+        "gender": "male",
+        "location": "Scottsdale",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "arizona-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2025/02/arizona7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/arizona-7",
+      "file_size_mb": 2.9,
+      "metadata": {
+        "notes": "Auto-discovered - recording 7 (most recent upload)",
+        "upload_date": "2025-02-01",
+        "recording_date": "02/01/2025",
+        "age": 29,
+        "gender": "female",
+        "location": "Tokyo, Japan",
+        "ethnicity": "Caucasian/Black",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "url_patterns": {
+    "arizona-1-3": "2011/08/",
+    "arizona-4": "2012/11/",
+    "arizona-5": "2012/12/",
+    "arizona-6": "2019/07/",
+    "arizona-7": "2025/02/",
+    "note": "Files span multiple upload periods: 2011, 2012, 2019, 2025"
+  },
+  "notes": [
+    "Arizona has 7 recordings total - ALL COMPLETE",
+    "Total size: ~16.0 MB",
+    "URL patterns: Multiple directories (2011/08, 2012/11, 2012/12, 2019/07, 2025/02)",
+    "All URLs require query parameter: ?_=1",
+    "Discovered using automated fetch_state_urls.py script",
+    "Downloaded: November 10, 2025",
+    "Status: Complete - all files validated"
+  ]
+}

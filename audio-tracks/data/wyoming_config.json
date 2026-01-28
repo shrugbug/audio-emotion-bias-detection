@@ -1,0 +1,124 @@
+{
+  "state": "wyoming",
+  "base_url": "https://www.dialectsarchive.com/wyoming",
+  "recordings": [
+    {
+      "id": "wyoming-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wyoming1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 72,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/10/wyoming2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2012-10-01",
+        "recording_date": "10/01/2012",
+        "age": 30,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/10/wyoming3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2012-10-01",
+        "recording_date": "10/01/2012",
+        "age": 42,
+        "gender": "female",
+        "location": "Saratoga, Wyoming",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/10/wyoming4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2012-10-01",
+        "recording_date": "10/01/2012",
+        "age": 31,
+        "gender": "male",
+        "location": "Basin, Wyoming",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/10/wyoming5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2012-10-01",
+        "recording_date": "10/01/2012",
+        "age": 28,
+        "gender": "female",
+        "location": "Lander, Wyoming",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/07/wyoming6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2017-07-01",
+        "recording_date": "07/01/2017",
+        "age": 58,
+        "gender": "male",
+        "location": "Powell, Wyoming",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wyoming-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2024/09/wyoming7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wyoming-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2024-09-01",
+        "recording_date": "09/01/2024",
+        "age": 40,
+        "gender": "female",
+        "location": "Cheyenne, Wyoming",
+        "ethnicity": "White/Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 7,
+  "status": "complete",
+  "total_size_mb": 14.1,
+  "download_date": "2025-11-10"
+}

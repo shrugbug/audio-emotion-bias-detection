@@ -1,0 +1,319 @@
+{
+  "state": "missouri",
+  "base_url": "https://www.dialectsarchive.com/missouri",
+  "recordings": [
+    {
+      "id": "missouri-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Kansas City, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "male",
+        "location": "Kansas City, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "female",
+        "location": "Kansas City, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 15,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 15,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 17,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 16,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 16,
+        "gender": "female",
+        "location": "Portsmouth, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 17,
+        "gender": "male",
+        "location": "Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 41,
+        "gender": "female",
+        "location": "Kansas City, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Branson, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 27,
+        "gender": "female",
+        "location": "Lexington, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 26,
+        "gender": "male",
+        "location": "Springfield, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Springfield, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "male",
+        "location": "Louisville, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 25,
+        "gender": "female",
+        "location": "Springfield, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Smithville, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-18",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri18.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-18",
+      "metadata": {
+        "notes": "Auto-discovered - recording 18",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 26,
+        "gender": "male",
+        "location": "Springfield, Missouri",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-19",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri19.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-19",
+      "metadata": {
+        "notes": "Auto-discovered - recording 19",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "male",
+        "location": "New Orleans, Louisiana",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "missouri-20",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/missouri20.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/missouri-20",
+      "metadata": {
+        "notes": "Auto-discovered - recording 20",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 49,
+        "gender": "male",
+        "location": "Owatonna, Minnesota",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 20,
+  "status": "complete",
+  "total_size_mb": 26.5,
+  "download_date": "2025-11-10"
+}

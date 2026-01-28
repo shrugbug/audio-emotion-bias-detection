@@ -1,0 +1,304 @@
+{
+  "state": "tennessee",
+  "base_url": "https://www.dialectsarchive.com/tennessee",
+  "recordings": [
+    {
+      "id": "tennessee-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 67,
+        "gender": "female",
+        "location": "Nashville, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "male",
+        "location": "Madison",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 54,
+        "gender": "male",
+        "location": "Madison, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 34,
+        "gender": "female",
+        "location": "Madison, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 11,
+        "gender": "male",
+        "location": "Nashville, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 58,
+        "gender": "male",
+        "location": "Madison, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "female",
+        "location": "Nashville, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 26,
+        "gender": "female",
+        "location": "Memphis, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/tennessee9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "male",
+        "location": "Memphis, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/11/tennessee10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2012-11-01",
+        "recording_date": "11/01/2012",
+        "age": 30,
+        "gender": "female",
+        "location": "Hendersonville, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/03/tennessee11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2019-03-01",
+        "recording_date": "03/01/2019",
+        "age": 50,
+        "gender": "female",
+        "location": "Lancaster, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/10/tennessee12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2019-10-01",
+        "recording_date": "10/01/2019",
+        "age": 19,
+        "gender": "female",
+        "location": "Nashville, but raised in Murfreesboro, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/05/tennessee13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2021-05-01",
+        "recording_date": "05/01/2021",
+        "age": 85,
+        "gender": "male",
+        "location": "Dekalb County, Tennessee",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/06/tennessee14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2021-06-01",
+        "recording_date": "06/01/2021",
+        "age": 73,
+        "gender": "female",
+        "location": "Oliver Springs, Tennessee",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/06/tennessee15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2021-06-01",
+        "recording_date": "06/01/2021",
+        "age": 54,
+        "gender": "female",
+        "location": "Claxton",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/10/tennessee16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2021-10-01",
+        "recording_date": "10/01/2021",
+        "age": 65,
+        "gender": "female",
+        "location": "Macon, Tennessee",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/10/tennessee17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2021-10-01",
+        "recording_date": "10/01/2021",
+        "age": 66,
+        "gender": "male",
+        "location": "Jackson",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-18",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2022/08/tennessee18.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-18",
+      "metadata": {
+        "notes": "Auto-discovered - recording 18",
+        "upload_date": "2022-08-01",
+        "recording_date": "08/01/2022",
+        "age": 57,
+        "gender": "male",
+        "location": "Knoxville",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "tennessee-19",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/08/tennessee19.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/tennessee-19",
+      "metadata": {
+        "notes": "Auto-discovered - recording 19",
+        "upload_date": "2023-08-01",
+        "recording_date": "08/01/2023",
+        "age": 55,
+        "gender": "male",
+        "location": "Knoxville, Tennessee",
+        "ethnicity": "white",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 19,
+  "status": "complete",
+  "total_size_mb": 41.6,
+  "download_date": "2025-11-10"
+}

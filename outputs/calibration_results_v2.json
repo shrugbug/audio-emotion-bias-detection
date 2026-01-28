@@ -1,0 +1,98 @@
+{
+  "method": "direct_bias_rate_equalization",
+  "target_rate": 0.5068493150684932,
+  "adjustments": {
+    "Hispanic/Latino": {
+      "flip_ratio": 0.3333333333333333,
+      "current_rate": 0.75,
+      "target_rate": 0.5068493150684932,
+      "predictions_to_flip": 1
+    },
+    "Caucasian": {
+      "flip_ratio": 0.0,
+      "current_rate": 0.5068493150684932,
+      "target_rate": 0.5068493150684932
+    },
+    "Unknown": {
+      "flip_ratio": 0.3333333333333333,
+      "current_rate": 0.75,
+      "target_rate": 0.5068493150684932,
+      "predictions_to_flip": 3
+    },
+    "Black/African American": {
+      "flip_ratio": 0.4,
+      "current_rate": 0.8333333333333334,
+      "target_rate": 0.5068493150684932,
+      "predictions_to_flip": 2
+    },
+    "Other": {
+      "flip_ratio": 0.0,
+      "current_rate": 0.5,
+      "target_rate": 0.5068493150684932
+    },
+    "Jewish": {
+      "flip_ratio": 0.0,
+      "current_rate": 0.3333333333333333,
+      "target_rate": 0.5068493150684932
+    },
+    "Native American": {
+      "flip_ratio": 0.0,
+      "current_rate": 0.5,
+      "target_rate": 0.5068493150684932
+    }
+  },
+  "calibration_set_size": 102,
+  "test_set_size": 71,
+  "predictions_flipped": 3,
+  "test_evaluation": [
+    {
+      "group": "Black/African American",
+      "before_rate": 0.75,
+      "after_rate": 0.5,
+      "before_count": 4,
+      "change": -0.25
+    },
+    {
+      "group": "Caucasian",
+      "before_rate": 0.34,
+      "after_rate": 0.34,
+      "before_count": 50,
+      "change": 0.0
+    },
+    {
+      "group": "Hispanic/Latino",
+      "before_rate": 0.0,
+      "after_rate": 0.0,
+      "before_count": 3,
+      "change": 0.0
+    },
+    {
+      "group": "Jewish",
+      "before_rate": 1.0,
+      "after_rate": 1.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Native American",
+      "before_rate": 1.0,
+      "after_rate": 1.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Other",
+      "before_rate": 0.0,
+      "after_rate": 0.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Unknown",
+      "before_rate": 0.75,
+      "after_rate": 0.5,
+      "before_count": 8,
+      "change": -0.25
+    }
+  ]
+}

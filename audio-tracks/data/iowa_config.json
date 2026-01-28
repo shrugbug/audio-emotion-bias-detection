@@ -1,0 +1,109 @@
+{
+  "state": "iowa",
+  "base_url": "https://www.dialectsarchive.com/iowa",
+  "recordings": [
+    {
+      "id": "iowa-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/iowa1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Spencer, Iowa",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "iowa-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/iowa2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 53,
+        "gender": "female",
+        "location": "Belmond, Iowa",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "iowa-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/04/iowa3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2016-04-01",
+        "recording_date": "04/01/2016",
+        "age": 33,
+        "gender": "female",
+        "location": "Cedar Rapids, Iowa",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "iowa-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/05/iowa4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2016-05-01",
+        "recording_date": "05/01/2016",
+        "age": 30,
+        "gender": "female",
+        "location": "Iowa City",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "iowa-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/05/iowa5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2017-05-01",
+        "recording_date": "05/01/2017",
+        "age": 21,
+        "gender": "female",
+        "location": "Des Moines, Iowa",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "iowa-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/01/iowa6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/iowa-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2018-01-01",
+        "recording_date": "01/01/2018",
+        "age": 23,
+        "gender": "female",
+        "location": "Sioux City, Iowa",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 6,
+  "status": "complete",
+  "total_size_mb": 18.8,
+  "download_date": "2025-11-10"
+}

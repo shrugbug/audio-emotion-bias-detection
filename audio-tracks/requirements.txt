@@ -1,0 +1,12 @@
+# Requirements for Alabama Dialect Archive Download Scripts
+
+# For browser-based downloading (optional - only if automated download needed)
+selenium>=4.0.0
+webdriver-manager>=3.8.0
+
+# No requirements needed for:
+# - check_audio.py (uses only standard library)
+# - download_alabama.py (uses only standard library)
+# - download_alabama.sh (pure bash)
+# - check_audio.sh (pure bash)
+

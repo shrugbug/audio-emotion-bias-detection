@@ -1,0 +1,244 @@
+{
+  "state": "virginia",
+  "base_url": "https://www.dialectsarchive.com/virginia",
+  "recordings": [
+    {
+      "id": "virginia-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 29,
+        "gender": "female",
+        "location": "Lynchburg, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Hillsville, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "male",
+        "location": "Radford, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 68,
+        "gender": "female",
+        "location": "Martinsville, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 26,
+        "gender": "male",
+        "location": "Leesburg, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "female",
+        "location": "Springfield, Virginia",
+        "ethnicity": "Armenian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 58,
+        "gender": "male",
+        "location": "Tangier Island, Chesapeake Bay, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 58,
+        "gender": "female",
+        "location": "Tangier Island, Chesapeake Bay, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/virginia9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 61,
+        "gender": "male",
+        "location": "Tangier Island, Chesapeake Bay, Virginia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/12/virginia10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2013-12-01",
+        "recording_date": "12/01/2013",
+        "age": 29,
+        "gender": "male",
+        "location": "Arlington",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/01/virginia11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2020-01-01",
+        "recording_date": "01/01/2020",
+        "age": 56,
+        "gender": "female",
+        "location": "Richmond, Virginia",
+        "ethnicity": "African American",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/01/virginia12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2020-01-01",
+        "recording_date": "01/01/2020",
+        "age": 92,
+        "gender": "male",
+        "location": "Richmond",
+        "ethnicity": "white",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/11/virginia13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2021-11-01",
+        "recording_date": "11/01/2021",
+        "age": 50,
+        "gender": "male",
+        "location": "Falling Spring, Virginia",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2022/01/virginia14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2022-01-01",
+        "recording_date": "01/01/2022",
+        "age": 33,
+        "gender": "female",
+        "location": "Harrisonburg, Virginia",
+        "ethnicity": "White/Hispanic",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "virginia-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/04/virginia15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/virginia-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2023-04-01",
+        "recording_date": "04/01/2023",
+        "age": 16,
+        "gender": "male",
+        "location": "Alexandria, Virginia",
+        "ethnicity": "White/Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 15,
+  "status": "complete",
+  "total_size_mb": 28.9,
+  "download_date": "2025-11-10"
+}

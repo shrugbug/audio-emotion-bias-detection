@@ -1,0 +1,229 @@
+{
+  "state": "mississippi",
+  "base_url": "https://www.dialectsarchive.com/mississippi",
+  "recordings": [
+    {
+      "id": "mississippi-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/mississippi1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "male",
+        "location": "Memphis",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/mississippi2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "female",
+        "location": "Grenada County, Mississippi",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/mississippi3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 63,
+        "gender": "male",
+        "location": "Grenada County, Mississippi",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/mississippi4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 42,
+        "gender": "male",
+        "location": "Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/01/mississippi5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2013-01-01",
+        "recording_date": "01/01/2013",
+        "age": 52,
+        "gender": "female",
+        "location": "Gulfport, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 45,
+        "gender": "female",
+        "location": "Clarksdale, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 56,
+        "gender": "male",
+        "location": "Clarksdale, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 90,
+        "gender": "female",
+        "location": "Helena, Arkansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 79,
+        "gender": "female",
+        "location": "Clarksdale, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 87,
+        "gender": "female",
+        "location": "Clarksdale, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/Mississippi11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 83,
+        "gender": "male",
+        "location": "Ecru, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/mississippi12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 88,
+        "gender": "female",
+        "location": "Yazoo, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2016/10/mississippi13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2016-10-01",
+        "recording_date": "10/01/2016",
+        "age": 72,
+        "gender": "male",
+        "location": "Yazoo County",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "mississippi-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/05/mississippi14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/mississippi-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2017-05-01",
+        "recording_date": "05/01/2017",
+        "age": 53,
+        "gender": "female",
+        "location": "Monticello, Mississippi",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 14,
+  "status": "complete",
+  "total_size_mb": 38.5,
+  "download_date": "2025-11-10"
+}

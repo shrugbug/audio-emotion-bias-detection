@@ -1,0 +1,124 @@
+{
+  "state": "colorado",
+  "base_url": "https://www.dialectsarchive.com/colorado",
+  "recordings": [
+    {
+      "id": "colorado-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 56,
+        "gender": "male",
+        "location": "Denver, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 83,
+        "gender": "female",
+        "location": "Denver, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 79,
+        "gender": "female",
+        "location": "Rocky Ford, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 59,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 41,
+        "gender": "female",
+        "location": "Florence, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/colorado6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 19,
+        "gender": "female",
+        "location": "Denver, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "colorado-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/05/colorado7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/colorado-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2017-05-01",
+        "recording_date": "05/01/2017",
+        "age": 24,
+        "gender": "female",
+        "location": "Fort Morgan, Colorado",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 7,
+  "status": "complete",
+  "total_size_mb": 15.8,
+  "download_date": "2025-11-10"
+}

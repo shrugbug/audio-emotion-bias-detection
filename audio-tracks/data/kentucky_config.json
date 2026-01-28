@@ -1,0 +1,244 @@
+{
+  "state": "kentucky",
+  "base_url": "https://www.dialectsarchive.com/kentucky",
+  "recordings": [
+    {
+      "id": "kentucky-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 17,
+        "gender": "female",
+        "location": "Paducah",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 43,
+        "gender": "female",
+        "location": "Fulton, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/08/kentucky3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2023-08-01",
+        "recording_date": "08/01/2023",
+        "age": 82,
+        "gender": "female",
+        "location": "Carroll County, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 19,
+        "gender": "female",
+        "location": "Paducah, Kentucky",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Louisville, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 38,
+        "gender": "male",
+        "location": "Shelbyville, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "female",
+        "location": "Louisville, Kentucky",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 34,
+        "gender": "male",
+        "location": "Marion, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 62,
+        "gender": "female",
+        "location": "Marion, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kentucky10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 69,
+        "gender": "male",
+        "location": "Marion, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/kentucky11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 45,
+        "gender": "male",
+        "location": "Flemingsburg, Kentucky",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/08/kentucky12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2014-08-01",
+        "recording_date": "08/01/2014",
+        "age": 55,
+        "gender": "male",
+        "location": "Harlan, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/05/kentucky13-1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2019-05-01",
+        "recording_date": "05/01/2019",
+        "age": 23,
+        "gender": "female",
+        "location": "Nashville, Tennessee",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/04/kentucky14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2023-04-01",
+        "recording_date": "04/01/2023",
+        "age": 23,
+        "gender": "male",
+        "location": "Louisville",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kentucky-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2024/09/kentucky15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kentucky-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2024-09-01",
+        "recording_date": "09/01/2024",
+        "age": 20,
+        "gender": "female",
+        "location": "Owensboro, Kentucky",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 15,
+  "status": "complete",
+  "total_size_mb": 25.1,
+  "download_date": "2025-11-10"
+}

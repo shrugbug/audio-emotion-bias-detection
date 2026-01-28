@@ -1,0 +1,79 @@
+{
+  "state": "new-mexico",
+  "base_url": "https://www.dialectsarchive.com/new-mexico",
+  "recordings": [
+    {
+      "id": "new-mexico-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newmexico1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-mexico-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 70,
+        "gender": "female",
+        "location": "Canutillo, Texas",
+        "ethnicity": "Hispanic",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-mexico-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newmexico2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-mexico-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 66,
+        "gender": "female",
+        "location": "Isleta Pueblo, New Mexico",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-mexico-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newmexico3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-mexico-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 37,
+        "gender": "male",
+        "location": "Gallup, New Mexico",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-mexico-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newmexico4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-mexico-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 72,
+        "gender": "female",
+        "location": "Isleta Pueblo, New Mexico",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 4,
+  "status": "complete",
+  "total_size_mb": 8.7,
+  "download_date": "2025-11-10"
+}

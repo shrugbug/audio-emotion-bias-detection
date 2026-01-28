@@ -1,0 +1,29 @@
+{
+  "state": "new-jersey",
+  "base_url": "https://www.dialectsarchive.com/new-jersey",
+  "recordings": [
+    {
+      "id": "new-jersey-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/YYYY/MM/new-jersey1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-jersey-1",
+      "metadata": {
+        "age": "UNKNOWN",
+        "gender": "UNKNOWN",
+        "location": "UNKNOWN",
+        "ethnicity": "UNKNOWN",
+        "birth_year": "UNKNOWN",
+        "notes": "Template - update with actual data",
+        "recording_date": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ]
+}

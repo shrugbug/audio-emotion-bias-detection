@@ -1,0 +1,49 @@
+{
+  "state": "rhode-island",
+  "base_url": "https://www.dialectsarchive.com/rhode-island",
+  "recordings": [
+    {
+      "id": "rhode-island-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/11/rhodeisland1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/rhode-island-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2012-11-01",
+        "recording_date": "11/01/2012",
+        "age": 34,
+        "gender": "male",
+        "location": "Providence, Rhode Island",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "rhode-island-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/07/rhodeisland2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/rhode-island-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2018-07-01",
+        "recording_date": "07/01/2018",
+        "age": 61,
+        "gender": "male",
+        "location": "East Providence, Rhode Island",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 2,
+  "status": "complete",
+  "total_size_mb": 6.0,
+  "download_date": "2025-11-10"
+}

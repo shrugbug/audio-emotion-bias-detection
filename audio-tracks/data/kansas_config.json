@@ -1,0 +1,139 @@
+{
+  "state": "kansas",
+  "base_url": "https://www.dialectsarchive.com/kansas",
+  "recordings": [
+    {
+      "id": "kansas-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 23,
+        "gender": "male",
+        "location": "Overland Park, Kansas",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "female",
+        "location": "Kansas City",
+        "ethnicity": "Caucasisan",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 51,
+        "gender": "male",
+        "location": "Kassel, Germany",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "male",
+        "location": "northeast Kansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Hutchinson, Kansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/kansas6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 53,
+        "gender": "male",
+        "location": "Sacramento, California",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/07/kansas7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2017-07-01",
+        "recording_date": "07/01/2017",
+        "age": 48,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "kansas-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/05/kansas-8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/kansas-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2018-05-01",
+        "recording_date": "05/01/2018",
+        "age": 69,
+        "gender": "male",
+        "location": "Ottawa, Kansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 8,
+  "status": "complete",
+  "total_size_mb": 16.4,
+  "download_date": "2025-11-10"
+}

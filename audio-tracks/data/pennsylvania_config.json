@@ -1,0 +1,229 @@
+{
+  "state": "pennsylvania",
+  "base_url": "https://www.dialectsarchive.com/pennsylvania",
+  "recordings": [
+    {
+      "id": "pennsylvania-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 30,
+        "gender": "female",
+        "location": "Upper Darby, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 70,
+        "gender": "female",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "male",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 61,
+        "gender": "male",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 44,
+        "gender": "male",
+        "location": "York, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 32,
+        "gender": "male",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/pennsylvania9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 59,
+        "gender": "male",
+        "location": "Uniontown, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/09/pennsylvania10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2014-09-01",
+        "recording_date": "09/01/2014",
+        "age": 29,
+        "gender": "male",
+        "location": "Swarthmore",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/01/pennsylvania11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2019-01-01",
+        "recording_date": "01/01/2019",
+        "age": 18,
+        "gender": "female",
+        "location": "Pittsburgh, Pennsylvania",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/03/pennsylvania12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2019-03-01",
+        "recording_date": "03/01/2019",
+        "age": 20,
+        "gender": "female",
+        "location": "Pittsburgh",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/05/pennsylvania13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2020-05-01",
+        "recording_date": "05/01/2020",
+        "age": 57,
+        "gender": "female",
+        "location": "Philadelphia, Pennsylvania",
+        "ethnicity": "white",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "pennsylvania-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/12/pennsylvania14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/pennsylvania-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2021-12-01",
+        "recording_date": "12/01/2021",
+        "age": 40,
+        "gender": "male",
+        "location": "Newportville",
+        "ethnicity": "Caucasian/White",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 14,
+  "status": "complete",
+  "total_size_mb": 29.3,
+  "download_date": "2025-11-10"
+}

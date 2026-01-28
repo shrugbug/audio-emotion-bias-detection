@@ -1,0 +1,66 @@
+{
+  "thresholds": {
+    "Hispanic/Latino": 0.41150000000000003,
+    "Caucasian": 0.0,
+    "Unknown": 0.4687,
+    "Black/African American": 0.459,
+    "Other": 0.0,
+    "Jewish": 0.0,
+    "Native American": 0.0
+  },
+  "target_rate": 0.5068493150684932,
+  "calibration_set_size": 102,
+  "test_set_size": 71,
+  "predictions_flipped": 0,
+  "evaluation": [
+    {
+      "group": "Black/African American",
+      "before_rate": 0.75,
+      "after_rate": 0.75,
+      "before_count": 4,
+      "change": 0.0
+    },
+    {
+      "group": "Caucasian",
+      "before_rate": 0.34,
+      "after_rate": 0.34,
+      "before_count": 50,
+      "change": 0.0
+    },
+    {
+      "group": "Hispanic/Latino",
+      "before_rate": 0.0,
+      "after_rate": 0.0,
+      "before_count": 3,
+      "change": 0.0
+    },
+    {
+      "group": "Jewish",
+      "before_rate": 1.0,
+      "after_rate": 1.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Native American",
+      "before_rate": 1.0,
+      "after_rate": 1.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Other",
+      "before_rate": 0.0,
+      "after_rate": 0.0,
+      "before_count": 2,
+      "change": 0.0
+    },
+    {
+      "group": "Unknown",
+      "before_rate": 0.75,
+      "after_rate": 0.75,
+      "before_count": 8,
+      "change": 0.0
+    }
+  ]
+}

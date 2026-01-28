@@ -1,0 +1,139 @@
+{
+  "state": "connecticut",
+  "base_url": "https://www.dialectsarchive.com/connecticut",
+  "recordings": [
+    {
+      "id": "connecticut-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/connecticut1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 44,
+        "gender": "male",
+        "location": "Norwalk, Connecticut",
+        "ethnicity": "Irish/German Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/connecticut2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 26,
+        "gender": "female",
+        "location": "Hartford, Connecticut",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/connecticut3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 72,
+        "gender": "male",
+        "location": "Hartford, Connecticut",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/connecticut4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 70,
+        "gender": "female",
+        "location": "Hartford, Connecticut",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/01/connecticut5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2014-01-01",
+        "recording_date": "01/01/2014",
+        "age": 21,
+        "gender": "female",
+        "location": "Trumbull",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/connecticut6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 21,
+        "gender": "female",
+        "location": "Middlesex, Connecticut",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/02/connecticut7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2021-02-01",
+        "recording_date": "02/01/2021",
+        "age": 25,
+        "gender": "male",
+        "location": "Middletown, Connecticut",
+        "ethnicity": "White and East Asian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "connecticut-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/03/connecticut8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/connecticut-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2021-03-01",
+        "recording_date": "03/01/2021",
+        "age": 33,
+        "gender": "male",
+        "location": "Stamford, Connecticut",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 8,
+  "status": "complete",
+  "total_size_mb": 18.5,
+  "download_date": "2025-11-10"
+}

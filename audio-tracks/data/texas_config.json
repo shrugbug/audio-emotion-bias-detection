@@ -1,0 +1,394 @@
+{
+  "state": "texas",
+  "base_url": "https://www.dialectsarchive.com/texas",
+  "recordings": [
+    {
+      "id": "texas-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 76,
+        "gender": "female",
+        "location": "San Marcos, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 62,
+        "gender": "male",
+        "location": "Mart, Texas",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 26,
+        "gender": "male",
+        "location": "Laredo, Texas",
+        "ethnicity": "Hispanic",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 62,
+        "gender": "female",
+        "location": "Weslaco, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 43,
+        "gender": "male",
+        "location": "Houston, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 63,
+        "gender": "female",
+        "location": "Topeka, Kansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 19,
+        "gender": "female",
+        "location": "Dallas, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "male",
+        "location": "Amarillo, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/06/texas9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2019-06-01",
+        "recording_date": "06/01/2019",
+        "age": 50,
+        "gender": "male",
+        "location": "Sanderson, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Texarkana, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "male",
+        "location": "Riopas, Texas",
+        "ethnicity": "Hispanic",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Austin, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Huntsville, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 54,
+        "gender": "male",
+        "location": "Beaumont, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "female",
+        "location": "Houston, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "female",
+        "location": "Amarillo, Texas",
+        "ethnicity": "Caucasian/Hispanic mix",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/texas17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "male",
+        "location": "Portales, New Mexico",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-18",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/10/texas18.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-18",
+      "metadata": {
+        "notes": "Auto-discovered - recording 18",
+        "upload_date": "2012-10-01",
+        "recording_date": "10/01/2012",
+        "age": 46,
+        "gender": "male",
+        "location": "Dallas, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-19",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/06/texas19.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-19",
+      "metadata": {
+        "notes": "Auto-discovered - recording 19",
+        "upload_date": "2020-06-01",
+        "recording_date": "06/01/2020",
+        "age": 42,
+        "gender": "female",
+        "location": "Irving, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-20",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/02/texas20-1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-20",
+      "metadata": {
+        "notes": "Auto-discovered - recording 20",
+        "upload_date": "2017-02-01",
+        "recording_date": "02/01/2017",
+        "age": 34,
+        "gender": "female",
+        "location": "Dallas, Texas",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-21",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/07/texas21.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-21",
+      "metadata": {
+        "notes": "Auto-discovered - recording 21",
+        "upload_date": "2017-07-01",
+        "recording_date": "07/01/2017",
+        "age": 20,
+        "gender": "female",
+        "location": "Brownsville, Texas",
+        "ethnicity": "Hispanic",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-22",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/10/texas22.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-22",
+      "metadata": {
+        "notes": "Auto-discovered - recording 22",
+        "upload_date": "2019-10-01",
+        "recording_date": "10/01/2019",
+        "age": 15,
+        "gender": "male",
+        "location": "Bryan, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-23",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/01/texas23.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-23",
+      "metadata": {
+        "notes": "Auto-discovered - recording 23",
+        "upload_date": "2021-01-01",
+        "recording_date": "01/01/2021",
+        "age": 20,
+        "gender": "female",
+        "location": "Fort Worth, Texas",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-24",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/02/texas24.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-24",
+      "metadata": {
+        "notes": "Auto-discovered - recording 24",
+        "upload_date": "2021-02-01",
+        "recording_date": "02/01/2021",
+        "age": 52,
+        "gender": "female",
+        "location": "Beaumont, Texas",
+        "ethnicity": "Black American",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "texas-25",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2025/07/texas25.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/texas-25",
+      "metadata": {
+        "notes": "Auto-discovered - recording 25",
+        "upload_date": "2025-07-01",
+        "recording_date": "07/01/2025",
+        "age": 16,
+        "gender": "female",
+        "location": "Georgia",
+        "ethnicity": "White/Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 25,
+  "status": "complete",
+  "total_size_mb": 54.0,
+  "download_date": "2025-11-10"
+}

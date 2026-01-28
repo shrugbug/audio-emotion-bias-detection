@@ -1,0 +1,215 @@
+{
+  "state": "alabama",
+  "base_url": "https://www.dialectsarchive.com/alabama",
+  "status": "complete",
+  "total_recordings": 14,
+  "total_size_mb": 25.46,
+  "recordings": [
+    {
+      "id": "alabama-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/08/alabama1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-1",
+      "metadata": {
+        "age": 21,
+        "birth_year": 1979,
+        "gender": "male",
+        "location": "Adamsville",
+        "ethnicity": "Caucasian",
+        "recorded_by": "Cynthia Blaise",
+        "recording_date": "07/01/2000",
+        "upload_date": "2000-07-01"
+      }
+    },
+    {
+      "id": "alabama-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-2",
+      "metadata": {
+        "age": 20,
+        "birth_year": 1980,
+        "gender": "female",
+        "location": "Birmingham",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-3",
+      "metadata": {
+        "age": 50,
+        "birth_year": 1949,
+        "gender": "female",
+        "location": "Jackson County",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-4",
+      "metadata": {
+        "age": "70s",
+        "birth_year": 1928,
+        "gender": "female",
+        "location": "Chambers County",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-5",
+      "metadata": {
+        "birth_year": 1980,
+        "gender": "male",
+        "location": "Brewton",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": "N/A"
+      }
+    },
+    {
+      "id": "alabama-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-6",
+      "metadata": {
+        "birth_year": 1981,
+        "gender": "male",
+        "location": "Elberta",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": "N/A"
+      }
+    },
+    {
+      "id": "alabama-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-7",
+      "metadata": {
+        "age": 13,
+        "birth_year": 1988,
+        "gender": "male",
+        "location": "Auburn",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-8",
+      "metadata": {
+        "age": 67,
+        "birth_year": 1934,
+        "gender": "female",
+        "location": "Auburn",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-9",
+      "metadata": {
+        "age": 60,
+        "birth_year": 1942,
+        "gender": "female",
+        "location": "Tuskegee",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-10",
+      "metadata": {
+        "gender": "female",
+        "location": "Lanett",
+        "ethnicity": "White",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "alabama-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-11",
+      "metadata": {
+        "age": 20,
+        "gender": "male",
+        "location": "Montgomery",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "alabama-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-12",
+      "metadata": {
+        "age": 20,
+        "birth_year": "1980s",
+        "gender": "male",
+        "location": "Birmingham",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alabama13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-13",
+      "metadata": {
+        "age": 24,
+        "birth_year": 1983,
+        "gender": "male",
+        "location": "Coosa County/Birmingham",
+        "ethnicity": "Black/African-American",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011"
+      }
+    },
+    {
+      "id": "alabama-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/05/alabama14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alabama-14",
+      "metadata": {
+        "age": 83,
+        "birth_year": 1937,
+        "gender": "female",
+        "location": "Elkwood (Madison County)",
+        "ethnicity": "White",
+        "upload_date": "2021-05-01",
+        "recording_date": "05/01/2021"
+      }
+    }
+  ],
+  "notes": [
+    "Alabama recordings use THREE different directory structures:",
+    "  alabama-1: 2012/08/ (oldest recording)",
+    "  alabama-2-13: 2011/08/ (bulk uploads)",
+    "  alabama-14: 2021/05/ (recent re-upload)",
+    "All URLs require query parameter: ?_=1",
+    "Downloaded: November 2025",
+    "Status: Complete - 14/14 files validated"
+  ]
+}

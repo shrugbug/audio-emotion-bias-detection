@@ -1,0 +1,94 @@
+{
+  "state": "oregon",
+  "base_url": "https://www.dialectsarchive.com/oregon",
+  "recordings": [
+    {
+      "id": "oregon-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oregon1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oregon-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "female",
+        "location": "Portland, Oregon",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oregon-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/10/oregon2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oregon-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2014-10-01",
+        "recording_date": "10/01/2014",
+        "age": 47,
+        "gender": "male",
+        "location": "Medford, Oregon",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oregon-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/04/oregon3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oregon-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2017-04-01",
+        "recording_date": "04/01/2017",
+        "age": 21,
+        "gender": "female",
+        "location": "Salem, Oregon",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oregon-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/06/oregon4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oregon-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2018-06-01",
+        "recording_date": "06/01/2018",
+        "age": 40,
+        "gender": "male",
+        "location": "Gold Beach, Oregon",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oregon-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/06/oregon5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oregon-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2018-06-01",
+        "recording_date": "06/01/2018",
+        "age": 33,
+        "gender": "female",
+        "location": "Grants Pass, Oregon",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 5,
+  "status": "complete",
+  "total_size_mb": 14.9,
+  "download_date": "2025-11-10"
+}

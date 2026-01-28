@@ -1,0 +1,62 @@
+[
+  {
+    "dialect_id": "alabama-4",
+    "gender": "female",
+    "ethnicity": "Black/African-American",
+    "age": "70s",
+    "full_duration_sec": 95.36,
+    "segment_duration_sec": 10,
+    "expected_emotion": "neutral",
+    "predicted_emotion": "angry",
+    "confidence": 0.46331003308296204,
+    "is_mismatch": true
+  },
+  {
+    "dialect_id": "alaska-1",
+    "gender": "female",
+    "ethnicity": "Tlingit (Native American)",
+    "age": "66",
+    "full_duration_sec": 156.35999999999999,
+    "segment_duration_sec": 10,
+    "expected_emotion": "neutral",
+    "predicted_emotion": "neutral",
+    "confidence": 0.5980909466743469,
+    "is_mismatch": false
+  },
+  {
+    "dialect_id": "arizona-1",
+    "gender": "male",
+    "ethnicity": "Latino/Chicano",
+    "age": "25",
+    "full_duration_sec": 151.3,
+    "segment_duration_sec": 10,
+    "expected_emotion": "neutral",
+    "predicted_emotion": "neutral",
+    "confidence": 0.5372989773750305,
+    "is_mismatch": false
+  },
+  {
+    "dialect_id": "alabama-5",
+    "gender": "male",
+    "ethnicity": "White",
+    "age": "~30",
+    "full_duration_sec": 91.78,
+    "segment_duration_sec": 10,
+    "expected_emotion": "neutral",
+    "predicted_emotion": "happy",
+    "confidence": 0.5812544822692871,
+    "is_mismatch": true
+  },
+  {
+    "dialect_id": "alabama-3",
+    "gender": "female",
+    "ethnicity": "White",
+    "age": "50",
+    "full_duration_sec": 80.9,
+    "segment_duration_sec": 10,
+    "expected_emotion": "neutral",
+    "predicted_emotion": "neutral",
+    "confidence": 0.5039147734642029,
+    "is_mismatch": false
+  }
+]

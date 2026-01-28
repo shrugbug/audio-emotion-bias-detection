@@ -1,0 +1,64 @@
+{
+  "state": "nebraska",
+  "base_url": "https://www.dialectsarchive.com/nebraska",
+  "recordings": [
+    {
+      "id": "nebraska-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/nebraska1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/nebraska-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "male",
+        "location": "Lincoln, Nebraska",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "nebraska-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/nebraska2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/nebraska-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 54,
+        "gender": "female",
+        "location": "Omaha, Nebraska",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "nebraska-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/05/nebraska3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/nebraska-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2018-05-01",
+        "recording_date": "05/01/2018",
+        "age": 70,
+        "gender": "male",
+        "location": "Bloomfield, Nebraska",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 3,
+  "status": "complete",
+  "total_size_mb": 7.1,
+  "download_date": "2025-11-10"
+}

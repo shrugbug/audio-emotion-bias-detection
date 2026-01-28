@@ -1,0 +1,199 @@
+{
+  "state": "south-carolina",
+  "base_url": "https://www.dialectsarchive.com/south-carolina",
+  "recordings": [
+    {
+      "id": "south-carolina-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/southcarolina1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 55,
+        "gender": "female",
+        "location": "Hickory, North Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/southcarolina2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "male",
+        "location": "Columbia, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/southcarolina3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 25,
+        "gender": "female",
+        "location": "Columbia, South Carolina",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/southcarolina4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 19,
+        "gender": "female",
+        "location": "Florence, South Carolina",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/southcarolina5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 59,
+        "gender": "female",
+        "location": "Patrick, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/southcarolina6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 78,
+        "gender": "female",
+        "location": "Leesville, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/southcarolina7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 25,
+        "gender": "male",
+        "location": "Greenwood, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/southcarolina8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 92,
+        "gender": "male",
+        "location": "Charleston, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2015/01/southcarolina9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2015-01-01",
+        "recording_date": "01/01/2015",
+        "age": 93,
+        "gender": "male",
+        "location": "Charleston, South Carolina",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/11/southcarolina10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2021-11-01",
+        "recording_date": "11/01/2021",
+        "age": 18,
+        "gender": "female",
+        "location": "Summerville",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2022/04/southcarolina11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2022-04-01",
+        "recording_date": "04/01/2022",
+        "age": 28,
+        "gender": "female",
+        "location": "Charleston, South Carolina",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "south-carolina-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2022/05/southcarolina12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/south-carolina-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2022-05-01",
+        "recording_date": "05/01/2022",
+        "age": 38,
+        "gender": "female",
+        "location": "Huger, South Carolina",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 12,
+  "status": "complete",
+  "total_size_mb": 24.3,
+  "download_date": "2025-11-10"
+}

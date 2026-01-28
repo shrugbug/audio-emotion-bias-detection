@@ -1,0 +1,244 @@
+{
+  "state": "illinois",
+  "base_url": "https://www.dialectsarchive.com/illinois",
+  "recordings": [
+    {
+      "id": "illinois-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "male",
+        "location": "Ottawa, Illinois",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Delavan, Illinois",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "female",
+        "location": "Addison, Illinois",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 23,
+        "gender": "female",
+        "location": "Harvey, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "male",
+        "location": "Lynwood, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "male",
+        "location": "Ravenswood, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 48,
+        "gender": "female",
+        "location": "Chicago, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "male",
+        "location": "Chicago, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "female",
+        "location": "Niles, Michigan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/illinois10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 51,
+        "gender": "male",
+        "location": "Chicago, Illinois",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/illinois11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 24,
+        "gender": "male",
+        "location": "Tinley Park",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/08/illinois12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2014-08-01",
+        "recording_date": "08/01/2014",
+        "age": 65,
+        "gender": "female",
+        "location": "Chicago, Illinois",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/08/illinois13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2014-08-01",
+        "recording_date": "08/01/2014",
+        "age": 66,
+        "gender": "male",
+        "location": "Granite City, Illinois",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2015/02/illinois14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2015-02-01",
+        "recording_date": "02/01/2015",
+        "age": 65,
+        "gender": "male",
+        "location": "Herrin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "illinois-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2015/02/illinois15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/illinois-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2015-02-01",
+        "recording_date": "02/01/2015",
+        "age": 36,
+        "gender": "male",
+        "location": "Carbondale, Illinois",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 15,
+  "status": "complete",
+  "total_size_mb": 22.8,
+  "download_date": "2025-11-10"
+}

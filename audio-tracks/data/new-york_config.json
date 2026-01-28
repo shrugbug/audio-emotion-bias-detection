@@ -1,0 +1,154 @@
+{
+  "state": "new-york",
+  "base_url": "https://www.dialectsarchive.com/new-york",
+  "recordings": [
+    {
+      "id": "new-york-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 39,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 37,
+        "gender": "female",
+        "location": "eastern Long Island, New York",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 49,
+        "gender": "male",
+        "location": "the Bronx",
+        "ethnicity": "Puerto Rican",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "male",
+        "location": "Brooklyn",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 53,
+        "gender": "male",
+        "location": "Queens",
+        "ethnicity": "Jewish",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 53,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Jewish",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 60,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Jewish",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "female",
+        "location": "the Bronx",
+        "ethnicity": "Jewish",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "new-york-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/newyork9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/new-york-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 54,
+        "gender": "male",
+        "location": "New York City",
+        "ethnicity": "Jewish",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 9,
+  "status": "complete",
+  "total_size_mb": 12.2,
+  "download_date": "2025-11-10"
+}

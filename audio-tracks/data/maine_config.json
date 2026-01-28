@@ -1,0 +1,64 @@
+{
+  "state": "maine",
+  "base_url": "https://www.dialectsarchive.com/maine",
+  "recordings": [
+    {
+      "id": "maine-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/maine1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/maine-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 86,
+        "gender": "male",
+        "location": "Willimantic, Connecticut",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "maine-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/maine2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/maine-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 20,
+        "gender": "male",
+        "location": "Portland, Maine",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "maine-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/maine3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/maine-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 95,
+        "gender": "female",
+        "location": "Nobleboro, Maine",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 3,
+  "status": "complete",
+  "total_size_mb": 7.1,
+  "download_date": "2025-11-10"
+}

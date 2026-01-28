@@ -1,0 +1,259 @@
+{
+  "state": "oklahoma",
+  "base_url": "https://www.dialectsarchive.com/oklahoma",
+  "recordings": [
+    {
+      "id": "oklahoma-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "male",
+        "location": "Cambridge, Nebraska",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Stillwater",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 28,
+        "gender": "male",
+        "location": "Stillwater, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma4a.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 34,
+        "gender": "male",
+        "location": "Wyandotte, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "female",
+        "location": "Ada, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 49,
+        "gender": "male",
+        "location": "southeastern Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 55,
+        "gender": "male",
+        "location": "Amarillo, Texas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 36,
+        "gender": "male",
+        "location": "Bartlesville, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 65,
+        "gender": "female",
+        "location": "Oklahoma City",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 52,
+        "gender": "female",
+        "location": "Shawnee, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 47,
+        "gender": "male",
+        "location": "Tulsa, Oklahoma",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma121.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Duncan",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/oklahoma13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 18,
+        "gender": "female",
+        "location": "Oklahoma City, Oklahoma",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/05/oklahoma14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2013-05-01",
+        "recording_date": "05/01/2013",
+        "age": 34,
+        "gender": "male",
+        "location": "Oklahoma City",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/07/oklahoma15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2013-07-01",
+        "recording_date": "07/01/2013",
+        "age": 44,
+        "gender": "male",
+        "location": "Kansas City",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "oklahoma-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/07/oklahoma16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/oklahoma-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2013-07-01",
+        "recording_date": "07/01/2013",
+        "age": 55,
+        "gender": "male",
+        "location": "Oklahoma City",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 16,
+  "status": "complete",
+  "total_size_mb": 26.6,
+  "download_date": "2025-11-10"
+}

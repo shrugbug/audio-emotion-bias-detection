@@ -1,0 +1,139 @@
+{
+  "state": "georgia",
+  "base_url": "https://www.dialectsarchive.com/georgia",
+  "recordings": [
+    {
+      "id": "georgia-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/georgia1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 43,
+        "gender": "male",
+        "location": "Savannah, Georgia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/georgia2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 59,
+        "gender": "male",
+        "location": "Macon, Georgia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/georgia3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 25,
+        "gender": "male",
+        "location": "Tifton, Georgia",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2018/04/georgia4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2018-04-01",
+        "recording_date": "04/01/2018",
+        "age": 25,
+        "gender": "male",
+        "location": "Atlanta, Georgia",
+        "ethnicity": "African American",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/07/georgia5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2020-07-01",
+        "recording_date": "07/01/2020",
+        "age": 40,
+        "gender": "female",
+        "location": "Cape Town, South Africa, but raised in Atlanta",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/05/georgia6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2021-05-01",
+        "recording_date": "05/01/2021",
+        "age": 73,
+        "gender": "female",
+        "location": "Milledgeville, Georgia",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/11/georgia7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2021-11-01",
+        "recording_date": "11/01/2021",
+        "age": 59,
+        "gender": "female",
+        "location": "Munich, Germany, but raised in Columbus, Georgia",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "georgia-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2021/11/georgia8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/georgia-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2021-11-01",
+        "recording_date": "11/01/2021",
+        "age": 80,
+        "gender": "female",
+        "location": "Columbus, Georgia",
+        "ethnicity": "Black",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 8,
+  "status": "complete",
+  "total_size_mb": 19.5,
+  "download_date": "2025-11-10"
+}

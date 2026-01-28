@@ -1,0 +1,184 @@
+{
+  "state": "minnesota",
+  "base_url": "https://www.dialectsarchive.com/minnesota",
+  "recordings": [
+    {
+      "id": "minnesota-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Dubuque, Iowa",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Annandale",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 48,
+        "gender": "female",
+        "location": "Monticello",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 23,
+        "gender": "female",
+        "location": "Liberal, Kansas",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 22,
+        "gender": "male",
+        "location": "Lakeville",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/minnesota6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Montivideo, Minnesota",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/01/minnesota7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2013-01-01",
+        "recording_date": "01/01/2013",
+        "age": 71,
+        "gender": "female",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/minnesota8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 24,
+        "gender": "male",
+        "location": "Edina, Minnesota",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/minnesota9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 38,
+        "gender": "male",
+        "location": "Benson, Minnesota",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/minnesota10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 54,
+        "gender": "male",
+        "location": "Minneapolis, Minnesota",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "minnesota-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/08/minnesota11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/minnesota-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2023-08-01",
+        "recording_date": "08/01/2023",
+        "age": 28,
+        "gender": "male",
+        "location": "Brooklyn Park",
+        "ethnicity": "White/Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 11,
+  "status": "complete",
+  "total_size_mb": 24.2,
+  "download_date": "2025-11-10"
+}

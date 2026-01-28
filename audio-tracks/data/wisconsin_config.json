@@ -1,0 +1,199 @@
+{
+  "state": "wisconsin",
+  "base_url": "https://www.dialectsarchive.com/wisconsin",
+  "recordings": [
+    {
+      "id": "wisconsin-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 50,
+        "gender": "male",
+        "location": "Kenosha, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 16,
+        "gender": "female",
+        "location": "Appleton, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 30,
+        "gender": "female",
+        "location": "Burlington, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 39,
+        "gender": "female",
+        "location": "Kenosha, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Barneveld, Wisconsin",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 5,
+        "gender": "female",
+        "location": "West Allis",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "gender": "female",
+        "location": "Edgerton, Wisconsin",
+        "ethnicity": "Caucasian",
+        "age": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Oshkosh, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/wisconsin9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 45,
+        "gender": "female",
+        "location": "Racine, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/04/wisconsin10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2017-04-01",
+        "recording_date": "04/01/2017",
+        "age": 19,
+        "gender": "female",
+        "location": "Milwaukee, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/05/wisconsin11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2019-05-01",
+        "recording_date": "05/01/2019",
+        "age": 48,
+        "gender": "female",
+        "location": "Milwaukee, Wisconsin",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "wisconsin-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2020/10/wisconsin12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/wisconsin-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2020-10-01",
+        "recording_date": "10/01/2020",
+        "age": 27,
+        "gender": "male",
+        "location": "Port Edwards, Wisconsin",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 12,
+  "status": "complete",
+  "total_size_mb": 20.0,
+  "download_date": "2025-11-10"
+}

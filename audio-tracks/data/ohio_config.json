@@ -1,0 +1,154 @@
+{
+  "state": "ohio",
+  "base_url": "https://www.dialectsarchive.com/ohio",
+  "recordings": [
+    {
+      "id": "ohio-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 53,
+        "gender": "female",
+        "location": "Cleveland, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 57,
+        "gender": "male",
+        "location": "Queensland",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 25,
+        "gender": "male",
+        "location": "Marietta, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 24,
+        "gender": "female",
+        "location": "Bristolville, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 14,
+        "gender": "male",
+        "location": "Steubenville, Ohio",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/ohio6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 21,
+        "gender": "female",
+        "location": "Cincinnati, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2013/01/ohio7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2013-01-01",
+        "recording_date": "01/01/2013",
+        "age": 36,
+        "gender": "female",
+        "location": "Ironton, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2014/07/ohio8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2014-07-01",
+        "recording_date": "07/01/2014",
+        "age": 26,
+        "gender": "male",
+        "location": "Lakewood",
+        "ethnicity": "Puerto Rican and Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "ohio-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/01/ohio9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/ohio-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2017-01-01",
+        "recording_date": "01/01/2017",
+        "age": 51,
+        "gender": "female",
+        "location": "Cincinnati, Ohio",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 9,
+  "status": "complete",
+  "total_size_mb": 19.2,
+  "download_date": "2025-11-10"
+}

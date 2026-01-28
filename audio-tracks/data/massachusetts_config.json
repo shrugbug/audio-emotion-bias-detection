@@ -1,0 +1,274 @@
+{
+  "state": "massachusetts",
+  "base_url": "https://www.dialectsarchive.com/massachusetts",
+  "recordings": [
+    {
+      "id": "massachusetts-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-1",
+      "metadata": {
+        "notes": "Auto-discovered - recording 1",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 79,
+        "gender": "female",
+        "location": "Boston, Massachusetts",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-2",
+      "metadata": {
+        "notes": "Auto-discovered - recording 2",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 46,
+        "gender": "female",
+        "location": "Andover, Massachusetts",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-3",
+      "metadata": {
+        "notes": "Auto-discovered - recording 3",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 47,
+        "gender": "male",
+        "location": "Somerville, Massachusetts",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-4",
+      "metadata": {
+        "notes": "Auto-discovered - recording 4",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 40,
+        "gender": "female",
+        "location": "Portugal",
+        "ethnicity": "Portuguese",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-5",
+      "metadata": {
+        "notes": "Auto-discovered - recording 5",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 46,
+        "gender": "male",
+        "location": "Cambridge, Massachusetts",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-6",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts6.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-6",
+      "metadata": {
+        "notes": "Auto-discovered - recording 6",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 70,
+        "gender": "male",
+        "location": "South Boston, Massachusetts",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-7",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2012/09/massachusetts7.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-7",
+      "metadata": {
+        "notes": "Auto-discovered - recording 7",
+        "upload_date": "2012-09-01",
+        "recording_date": "09/01/2012",
+        "age": 21,
+        "gender": "female",
+        "location": "Dorchester",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-8",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2025/08/massachusetts8.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-8",
+      "metadata": {
+        "notes": "Auto-discovered - recording 8",
+        "upload_date": "2025-08-01",
+        "recording_date": "08/01/2025",
+        "age": 65,
+        "gender": "male",
+        "location": "Dorchester",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-9",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/massachusetts9.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-9",
+      "metadata": {
+        "notes": "Auto-discovered - recording 9",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "age": 28,
+        "gender": "female",
+        "location": "South Boston",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-10",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2017/04/massachusetts10.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-10",
+      "metadata": {
+        "notes": "Auto-discovered - recording 10",
+        "upload_date": "2017-04-01",
+        "recording_date": "04/01/2017",
+        "age": 28,
+        "gender": "male",
+        "location": "Merrimac, Massachussetts",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-11",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/03/massachusetts11.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-11",
+      "metadata": {
+        "notes": "Auto-discovered - recording 11",
+        "upload_date": "2019-03-01",
+        "recording_date": "03/01/2019",
+        "age": 70,
+        "gender": "male",
+        "location": "Chelsea, Massachusetts",
+        "ethnicity": "Caucasian",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-12",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/05/massachusetts12.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-12",
+      "metadata": {
+        "notes": "Auto-discovered - recording 12",
+        "upload_date": "2019-05-01",
+        "recording_date": "05/01/2019",
+        "age": 30,
+        "gender": "female",
+        "location": "Everett",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-13",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/08/massachusetts13.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-13",
+      "metadata": {
+        "notes": "Auto-discovered - recording 13",
+        "upload_date": "2019-08-01",
+        "recording_date": "08/01/2019",
+        "age": 71,
+        "gender": "male",
+        "location": "Northampton, Massachusetts",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-14",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/09/massachusetts14.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-14",
+      "metadata": {
+        "notes": "Auto-discovered - recording 14",
+        "upload_date": "2019-09-01",
+        "recording_date": "09/01/2019",
+        "age": 70,
+        "gender": "male",
+        "location": "Duxbury, Massachusetts",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-15",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2019/11/massachusetts15.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-15",
+      "metadata": {
+        "notes": "Auto-discovered - recording 15",
+        "upload_date": "2019-11-01",
+        "recording_date": "11/01/2019",
+        "age": 57,
+        "gender": "male",
+        "location": "Fall River, Massachusetts",
+        "ethnicity": "Asian American",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-16",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2024/09/massachusetts16.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-16",
+      "metadata": {
+        "notes": "Auto-discovered - recording 16",
+        "upload_date": "2024-09-01",
+        "recording_date": "09/01/2024",
+        "age": 73,
+        "gender": "female",
+        "location": "Lynn",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "massachusetts-17",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2024/09/massachusetts17.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/massachusetts-17",
+      "metadata": {
+        "notes": "Auto-discovered - recording 17",
+        "upload_date": "2024-09-01",
+        "recording_date": "09/01/2024",
+        "age": 74,
+        "gender": "male",
+        "location": "Framingham, Massachusetts",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "notes": [
+    "This is a template config file.",
+    "To complete:",
+    "1. Visit https://www.dialectsarchive.com/<state> to see available recordings",
+    "2. For each recording, visit the page and find audio URL using browser DevTools",
+    "3. Add each recording to the 'recordings' array above",
+    "4. Update metadata from the page information",
+    "5. Run: python3 scripts/download_state.py <state>"
+  ],
+  "total_recordings": 17,
+  "status": "complete",
+  "total_size_mb": 45.5,
+  "download_date": "2025-11-10"
+}

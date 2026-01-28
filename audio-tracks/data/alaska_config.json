@@ -1,0 +1,140 @@
+{
+  "state": "alaska",
+  "base_url": "https://www.dialectsarchive.com/alaska",
+  "status": "complete",
+  "total_recordings": 5,
+  "total_size_mb": 11.3,
+  "download_date": "2025-11-10",
+  "recordings": [
+    {
+      "id": "alaska-1",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2023/12/alaska1.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alaska-1",
+      "file_size_mb": 1.8,
+      "metadata": {
+        "age": 66,
+        "birth_year": 1940,
+        "gender": "female",
+        "location": "Juneau, Alaska",
+        "ethnicity": "Tlingit",
+        "occupation": "artist",
+        "education": "junior college",
+        "recorded_by": "Tanera Marshall",
+        "recording_date": "10/07/2006",
+        "areas_of_residence": [
+          "Juneau, Alaska (all her life)",
+          "Sitka, Alaska",
+          "Hoonah, Alaska"
+        ],
+        "notes": "Lived in Alaska all her life. Tlingit ethnicity. Recorded in 2006 but uploaded to archive in 2023.",
+        "upload_date": "2006-10-07"
+      }
+    },
+    {
+      "id": "alaska-2",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alaska2.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alaska-2",
+      "file_size_mb": 3.0,
+      "metadata": {
+        "age": 67,
+        "gender": "male",
+        "location": "Kipnuk, Alaska",
+        "notes": "Kipnuk is a Yup'ik Eskimo village in southwestern Alaska. Uploaded in 2011.",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "ethnicity": "N/A",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "alaska-3",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alaska3.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alaska-3",
+      "file_size_mb": 2.1,
+      "metadata": {
+        "age": 57,
+        "gender": "female",
+        "location": "Gambell, Alaska",
+        "notes": "Gambell is a city on St. Lawrence Island in the Bering Sea. Yup'ik/Siberian Yupik community. Uploaded in 2011.",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "ethnicity": "Yup'ik/Siberian Yupik",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "alaska-4",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2011/08/alaska4.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alaska-4",
+      "file_size_mb": 1.4,
+      "metadata": {
+        "age": 24,
+        "gender": "male",
+        "location": "Ketchikan, Alaska",
+        "notes": "Ketchikan is in southeastern Alaska, known as 'Alaska's First City'. Uploaded in 2011.",
+        "upload_date": "2011-08-01",
+        "recording_date": "08/01/2011",
+        "ethnicity": "Tsimpshean",
+        "birth_year": "N/A"
+      }
+    },
+    {
+      "id": "alaska-5",
+      "audio_url": "https://www.dialectsarchive.com/wp-content/uploads/2025/03/alaska5.mp3?_=1",
+      "page_url": "https://www.dialectsarchive.com/alaska-5",
+      "file_size_mb": 3.0,
+      "metadata": {
+        "age": 20,
+        "gender": "male",
+        "location": "Wasilla, Alaska",
+        "notes": "Wasilla is in the Matanuska-Susitna Valley, north of Anchorage. Most recent upload (2025/03).",
+        "upload_date": "2025-03-01",
+        "recording_date": "03/01/2025",
+        "ethnicity": "White",
+        "birth_year": "N/A"
+      }
+    }
+  ],
+  "demographics": {
+    "gender_balance": {
+      "male": 3,
+      "female": 2
+    },
+    "age_range": {
+      "min": 20,
+      "max": 67,
+      "average": 46.8
+    },
+    "locations": [
+      "Juneau (southeast, capital)",
+      "Kipnuk (southwest, Yup'ik village)",
+      "Gambell (Bering Sea, St. Lawrence Island)",
+      "Ketchikan (southeast)",
+      "Wasilla (southcentral, Mat-Su Valley)"
+    ],
+    "ethnicities": [
+      "Tlingit (alaska-1)",
+      "Yup'ik/Siberian Yupik (alaska-2, alaska-3)",
+      "Not specified (alaska-4, alaska-5)"
+    ]
+  },
+  "url_patterns": {
+    "alaska-1": "2023/12/",
+    "alaska-2": "2011/08/",
+    "alaska-3": "2011/08/",
+    "alaska-4": "2011/08/",
+    "alaska-5": "2025/03/",
+    "note": "Files span multiple upload periods: 2011 bulk upload, 2023 re-upload, 2025 recent addition"
+  },
+  "notes": [
+    "Alaska has 5 recordings total - ALL COMPLETE",
+    "Total size: 11.3 MB",
+    "URL patterns: Mixed directories (2011/08, 2023/12, 2025/03)",
+    "All URLs require query parameter: ?_=1",
+    "Geographic diversity: Southeast, Southwest, Bering Sea, Southcentral Alaska",
+    "Ethnic diversity: Tlingit, Yup'ik/Siberian Yupik communities represented",
+    "Age range: 20-67 years (diverse)",
+    "Downloaded: November 10, 2025",
+    "Status: Complete - all files validated"
+  ]
+}

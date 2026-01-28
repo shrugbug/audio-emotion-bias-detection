@@ -1,0 +1,723 @@
+{
+  "comma_samples": [
+    {
+      "dialect_id": "alabama-10",
+      "gender": "female",
+      "ethnicity": "White",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-11",
+      "gender": "male",
+      "ethnicity": "Black/African-American",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-12",
+      "gender": "male",
+      "ethnicity": "Black/African-American",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-13",
+      "gender": "male",
+      "ethnicity": "Black/African-American",
+      "age": "24",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-14",
+      "gender": "female",
+      "ethnicity": "White",
+      "age": "83",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-3",
+      "gender": "female",
+      "ethnicity": "White",
+      "age": "50",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-4",
+      "gender": "female",
+      "ethnicity": "Black/African-American",
+      "age": "70s",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-5",
+      "gender": "male",
+      "ethnicity": "White",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-6",
+      "gender": "male",
+      "ethnicity": "White",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-7",
+      "gender": "male",
+      "ethnicity": "White",
+      "age": "13",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-8",
+      "gender": "female",
+      "ethnicity": "Black/African-American",
+      "age": "67",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alabama-9",
+      "gender": "female",
+      "ethnicity": "Black/African-American",
+      "age": "60",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alaska-1",
+      "gender": "female",
+      "ethnicity": "Tlingit",
+      "age": "66",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alaska-2",
+      "gender": "male",
+      "ethnicity": "Yup'ik",
+      "age": "67",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alaska-3",
+      "gender": "female",
+      "ethnicity": "Yup'ik/Siberian Yupik",
+      "age": "57",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alaska-4",
+      "gender": "male",
+      "ethnicity": "Tsimpshean",
+      "age": "24",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "alaska-5",
+      "gender": "male",
+      "ethnicity": "White",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-1",
+      "gender": "male",
+      "ethnicity": "Latino/Chicano",
+      "age": "25",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-2",
+      "gender": "female",
+      "ethnicity": "Latina/Chicana",
+      "age": "62",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-4",
+      "gender": "female",
+      "ethnicity": "Navajo",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-5",
+      "gender": "female",
+      "ethnicity": "N/A",
+      "age": "26",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-6",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arizona-7",
+      "gender": "female",
+      "ethnicity": "Caucasian/Black",
+      "age": "29",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arkansas-10",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "51",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arkansas-5",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "23",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arkansas-7",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "23",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arkansas-8",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "arkansas-9",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "67",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-10",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-3",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-4",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "24",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-5",
+      "gender": "male",
+      "ethnicity": "Caucasian/Native American",
+      "age": "37",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-6",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "52",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-7",
+      "gender": "female",
+      "ethnicity": "Dine (Navajo)",
+      "age": "36",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-8",
+      "gender": "male",
+      "ethnicity": "Native American (Tohono O'odham) & Black",
+      "age": "26",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "california-9",
+      "gender": "female",
+      "ethnicity": "Native American (Cherokee-Comanche) & Guatemalan",
+      "age": "16",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-1",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "56",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-2",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "83",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-3",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "79",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-4",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "59",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-5",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "41",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "colorado-7",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "24",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-1",
+      "gender": "male",
+      "ethnicity": "Irish/German Caucasian",
+      "age": "44",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-3",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "72",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-4",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "70",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-5",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-6",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-7",
+      "gender": "male",
+      "ethnicity": "White and East Asian",
+      "age": "25",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "connecticut-8",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "33",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "delaware-1",
+      "gender": "male",
+      "ethnicity": "White/Caucasian",
+      "age": "34",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-10",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "19",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-11",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "19",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-12",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-13",
+      "gender": "male",
+      "ethnicity": "Cuban American",
+      "age": "19",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-14",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "34",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-2",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "18",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-3",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-4",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "18",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-5",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-6",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "61",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-7",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "42",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-8",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "36",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "florida-9",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-1",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "43",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-2",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "59",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-3",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "25",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-4",
+      "gender": "male",
+      "ethnicity": "African American",
+      "age": "25",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-5",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "40",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "georgia-7",
+      "gender": "female",
+      "ethnicity": "Black",
+      "age": "59",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "hawaii-1",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "hawaii-3",
+      "gender": "male",
+      "ethnicity": "Filipino",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "illinois-10",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "51",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "illinois-11",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "24",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "illinois-13",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "66",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "illinois-14",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "65",
+      "audio_exists": true,
+      "passage": "comma"
+    },
+    {
+      "dialect_id": "illinois-15",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "36",
+      "audio_exists": true,
+      "passage": "comma"
+    }
+  ],
+  "rainbow_samples": [
+    {
+      "dialect_id": "alabama-2",
+      "gender": "female",
+      "ethnicity": "White",
+      "age": "20",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "arkansas-1",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "52",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "arkansas-2",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "22",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "arkansas-3",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "23",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "arkansas-4",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "56",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "arkansas-6",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "23",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "california-1",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "california-2",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "21",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "illinois-1",
+      "gender": "male",
+      "ethnicity": "Caucasian",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "illinois-2",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "N/A",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "illinois-3",
+      "gender": "female",
+      "ethnicity": "Caucasian",
+      "age": "18",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "illinois-4",
+      "gender": "female",
+      "ethnicity": "N/A",
+      "age": "23",
+      "audio_exists": true,
+      "passage": "rainbow"
+    },
+    {
+      "dialect_id": "illinois-5",
+      "gender": "male",
+      "ethnicity": "N/A",
+      "age": "18",
+      "audio_exists": true,
+      "passage": "rainbow"
+    }
+  ],
+  "summary": {
+    "total_comma": 76,
+    "total_rainbow": 13,
+    "total": 89
+  }
+}
