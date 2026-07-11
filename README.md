@@ -6,6 +6,10 @@ Analysis of demographic bias in HuBERT emotion recognition AI using the IDEA Dia
 
 Black/African American speakers experience **80% misclassification rate** vs **43.9% for Caucasian speakers** when reading neutral scripted text - a 1.82x disparity ratio.
 
+![Emotion recognition bias rate by ethnicity, showing Black/African American speakers at 80% vs a 43.9% Caucasian baseline](outputs/baseline_bias_by_ethnicity.png)
+
+*Every group is reading emotionally neutral text, so any non-neutral prediction is model error. Bars past the dashed Caucasian baseline indicate disproportionate misclassification.*
+
 ## Quick Links
 
 - [Full Report](FINAL_REPORT.md) - Complete analysis with methodology and findings
